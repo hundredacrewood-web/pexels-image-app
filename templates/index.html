@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pexels Image Search</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+
+    <div class="container">
+        <h1>Image Search App</h1>
+        <div class="search-box">
+            <input type="text" id="searchInput" placeholder="Search for images (e.g., cats, space)...">
+            <button onclick="searchImages()">Search</button>
+        </div>
+
+        <div id="imageGrid" class="gallery">
+            </div>
+    </div>
+
+    <script src="{{ url_for('static', filename='script.js') }}"></script>
+</body>
+</html>
